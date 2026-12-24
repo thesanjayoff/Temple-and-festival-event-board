@@ -1,0 +1,20 @@
+services:
+  koyil-kalam:
+    build: .
+    container_name: koyil-kalam
+    restart: unless-stopped
+    ports:
+      - "3000:3000"
+    environment:
+      - APP_NAME=Koyil Kalam
+      - BASE_URL=http://localhost:3000
+      - DB_PATH=/data/koyilkalam.db
+      - DEMO_MODE=1
+      - DEMO_OTP_MODE=1
+      - ENABLE_AI_ASSIST=0
+      - TZ=Asia/Kolkata
+    volumes:
+      - koyil_kalam_data:/data
+
+volumes:
+  koyil_kalam_data:
