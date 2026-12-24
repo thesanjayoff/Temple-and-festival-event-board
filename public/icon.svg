@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="Temple gopuram mark">
+  <rect width="64" height="64" rx="12" fill="#6b1d1d"/>
+  <path d="M26 11h12l-2 6H28l-2-6z" fill="#f3e5c8"/>
+  <circle cx="32" cy="8.5" r="2.2" fill="#f3e5c8"/>
+  <path d="M23 19h18l2 9H21l2-9z" fill="#f3e5c8"/>
+  <path d="M18 30h28l3 10H15l3-10z" fill="#f3e5c8"/>
+  <path d="M13 42h38v11H13V42z" fill="#f3e5c8"/>
+  <path d="M27 53v-7a5 5 0 0 1 10 0v7H27z" fill="#6b1d1d"/>
+  <rect x="28" y="21.5" width="8" height="4" rx="1" fill="#6b1d1d"/>
+  <rect x="24" y="32.5" width="16" height="4.5" rx="1" fill="#6b1d1d"/>
+</svg>
