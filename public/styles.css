@@ -226,14 +226,11 @@ a:hover {
 /* Standing Safety Warning */
 .safety-banner {
   background: var(--safety-bg);
-  border-left: 4px solid var(--safety-bar);
-  border-top: 1px solid #ecc9bc;
-  border-right: 1px solid #ecc9bc;
-  border-bottom: 1px solid #ecc9bc;
+  border: 1px solid #dfb3a3;
   color: var(--safety-text);
   padding: 0.7rem 1rem;
   margin: 1rem 0 0.75rem;
-  border-radius: 0 var(--radius-sm) var(--radius-sm) 0;
+  border-radius: var(--radius-sm);
   font-size: 0.93rem;
 }
 
@@ -496,7 +493,6 @@ textarea {
 .event-card {
   background: var(--surface);
   border: 1px solid var(--border);
-  border-left: 4px solid var(--brand);
   border-radius: var(--radius-md);
   padding: 1rem 1.15rem;
   display: flex;
@@ -504,9 +500,9 @@ textarea {
   gap: 0.55rem;
 }
 
-.event-card.status-changed { border-left-color: #b7791f; }
-.event-card.status-cancelled { border-left-color: #9b1c1c; background: #fffafa; }
-.event-card.is-unverified { border-left-color: #c2410c; border-style: dashed; border-left-style: solid; }
+.event-card.status-changed { border-color: #d9b25f; background: #fffdf5; }
+.event-card.status-cancelled { border-color: #da8f8f; background: #fffafa; }
+.event-card.is-unverified { border-color: #d99b66; border-style: dashed; background: #fffcf8; }
 
 .event-card-top {
   display: flex;
